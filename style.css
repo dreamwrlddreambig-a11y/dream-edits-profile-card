@@ -1,12 +1,20 @@
 .main
 {
-background-color: #fff;
 height: 100vh;
 margin: 0;
 display: flex;
 justify-content: center; /* centers content horizontically*/ 
 align-items: center; /* centers content vertically*/
 font-family: arial, sans-serif; /* adds frame work,stylish font to the text content on the background*/
+background: linear-gradient(-45deg, #4facfe, #00f2fe, #ff6ec4, #7873f5);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
 .card
