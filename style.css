@@ -14,7 +14,8 @@ font-family: arial, sans-serif; /* adds frame work,stylish font to the text cont
 background-color: rgba(255, 255, 255, 0.08);/*semi transparent*/
 backdrop-filter: blur(12px); /*this is the blur*/
 -webkit-backdrop-filter: blur(12px); /* for safari */
-width: 400px;
+  width: 90%;
+max-width: 350px;
 border-radius: 25px;
 padding: 15px;
 display: flex;
