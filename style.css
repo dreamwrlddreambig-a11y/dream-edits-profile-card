@@ -119,6 +119,7 @@ transform: scale(0.95); /* little press effect */
 .btn:hover
 {
 background: #33ccff;
+transform: scale(1.01)
 }
 
 
