@@ -42,11 +42,19 @@ box-shadow: 4px  4px 15px rgba(0,0,0,0.4) ;
 
 .avatar
 {
-width: 125px;
-height: 125px;
-border-radius: 50%;
-object-fit: cover;
-box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+
+  /* 🔥 GLOW RING */
+  padding: 3px;
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+  animation: rotateRing 4s linear infinite;
+}
+
+@keyframes rotateRing {
+  100% { transform: rotate(360deg); }
+}
 }
 
 .information
